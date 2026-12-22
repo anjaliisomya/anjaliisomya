@@ -20,7 +20,6 @@
 ## 💼 Professional Experience
 
 - **Centelli** — Software Developer
-- **Webtech Squads** — AI/ML Engineer
 - **MK App Creatives** — Software Engineer Intern
 
 ---
